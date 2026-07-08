@@ -1,0 +1,43 @@
+{
+  "name": "classtweaker-tmgrammar",
+  "author": "Jimmy474",
+  "version": "1.0.0",
+  "description": "TextMate grammar for the ClassTweaker & AccessWidener language",
+  "keywords": [
+    "classtweaker",
+    "accesswidener",
+    "minecraft",
+    "textmate",
+    "grammar",
+    "shiki",
+    "tmLanguage"
+  ],
+  "license": "MIT",
+  "files": [
+    "grammars",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./grammars/classtweaker.tmLanguage.json",
+    "./grammar": "./grammars/classtweaker.tmLanguage.json",
+    "./classtweaker": "./grammars/classtweaker.tmLanguage.json",
+    "./accesswidener": "./grammars/classtweaker.tmLanguage.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jimmy474/classtweaker-tmgrammar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jimmy474/classtweaker-tmgrammar/issues"
+  },
+  "homepage": "https://github.com/Jimmy474/classtweaker-tmgrammar#readme",
+  "types": "index.d.ts",
+  "type": "module",
+  "sideEffects": false,
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Jimmy474"
+  }
+}
