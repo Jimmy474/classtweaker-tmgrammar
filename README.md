@@ -11,9 +11,10 @@ npm install classtweaker-tmgrammar
 ## Usage with Shiki
 
 ```ts
-import grammar from "classtweaker-tmgrammar/grammar";
+import { classtweaker, accesswidener} from "classtweaker-tmgrammar";
 
-console.log(grammar);
+console.log(classtweaker);
+console.log(accesswidener);
 ```
 
 Or load the JSON file directly from:

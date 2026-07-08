@@ -15,15 +15,17 @@
   "license": "MIT",
   "files": [
     "grammars",
+    "index.js",
     "index.d.ts",
     "README.md",
     "LICENSE"
   ],
   "exports": {
-    ".": "./grammars/classtweaker.tmLanguage.json",
-    "./grammar": "./grammars/classtweaker.tmLanguage.json",
-    "./classtweaker": "./grammars/classtweaker.tmLanguage.json",
-    "./accesswidener": "./grammars/classtweaker.tmLanguage.json"
+    ".": "./index.js",
+    "./grammar": "./index.js",
+    "./grammars/classtweaker.tmLanguage.json": "./grammars/classtweaker.tmLanguage.json",
+    "./classtweaker": "./index.js",
+    "./accesswidener": "./index.js"
   },
   "repository": {
     "type": "git",
