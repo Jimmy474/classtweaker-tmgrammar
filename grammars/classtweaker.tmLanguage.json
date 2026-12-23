@@ -40,7 +40,7 @@
             "2": { "name": "storage.type.method.classtweaker" },
             "3": { "name": "entity.name.type.class.classtweaker" },
             "4": { "name": "variable.method.classtweaker" },
-            "5": { "name": "constant.other.reference.link.classtweaker" }
+            "5": { "name": "constant.other.method-descriptor.classtweaker" }
           }
         },
         {
@@ -50,7 +50,7 @@
             "2": { "name": "storage.type.field.classtweaker" },
             "3": { "name": "entity.name.type.class.classtweaker" },
             "4": { "name": "variable.field.classtweaker" },
-            "5": { "name": "constant.other.reference.link.classtweaker" }
+            "5": { "name": "constant.other.field-descriptor.classtweaker" }
           }
         },
         {
